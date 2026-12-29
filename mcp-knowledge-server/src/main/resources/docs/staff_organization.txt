@@ -1,0 +1,4 @@
+Staff roles (fictitious, for an academic prototype).
+The hospital manager monitors statistics and resources for all departments.
+The department manager follows the activity and beds of one department.
+Admission staff register arrivals and discharges. Only authorized staff change administrative records.

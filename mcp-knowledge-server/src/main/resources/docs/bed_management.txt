@@ -1,0 +1,5 @@
+Bed management (fictitious procedure for an academic prototype).
+A bed has one of three statuses: AVAILABLE, OCCUPIED or MAINTENANCE.
+A discharged patient's bed is cleaned before it is set to AVAILABLE.
+A bed under maintenance is not operational and cannot receive a patient.
+When a department exceeds 85 percent occupancy, the department manager is informed.

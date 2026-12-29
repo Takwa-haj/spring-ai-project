@@ -1,0 +1,5 @@
+Bed occupancy rate: occupied beds divided by operational beds, multiplied by 100.
+Operational beds are occupied plus available beds. Beds under maintenance are excluded.
+
+Average length of stay: total days of completed stays divided by the number of completed stays.
+It measures duration, while occupancy rate measures how much capacity is in use.
